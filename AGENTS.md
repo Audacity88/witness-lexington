@@ -14,3 +14,8 @@ Follow the current card's scope. Current task instructions and the standing vali
 - Do not launch a browser, take screenshots, or run `test/ui-shots.mjs`. Reviewers own headless browser playtests and screenshots outside the implementer's sandbox. Pending browser acceptance does not block handoff.
 - Leave changes uncommitted for the wrapper. Do not commit or push.
 - When the scoped work and non-browser tests are complete, finish with `SUMMARY:` and `STATUS: ready`. Include changed files, test commands and results, and anything unverified.
+
+## Test and commit standards
+
+- Never change an existing test's assertions just to make a run pass. If a test looks wrong, explain why in the PR and leave the assertion for a human to change.
+- Keep chat or attempt history ("tried X, then Y", conversation references) out of code comments and commit messages. Comments describe the code as it is; commits describe the change.
